@@ -11,7 +11,7 @@ Op deze pagina vind je de actuele versies van de verschillende componenten van d
 |:---------------------------|:------------------------------------------------------------------------------------|:---------------------|
 | HyDAMO-validatiemodule     | 1.7.0 (ondersteuning voor HyDAMO 2.6)**\*\*** <br/>                                 | 17-11-2026           |
 | HyDAMO-validatie-API       | 1.2.6.0 (ondersteuning SWAGGER documentatie, monitoring gebruik webclient)          | 23-11-2026           |
-| HyDAMO-validatie-webclient | 2.0.4 (verwerken grote invoerbestanden, monitoring gebruik webclient)               | 23-11-2026           |
+| HyDAMO-validatie-webclient | 2.0.6 (verwerken grote invoerbestanden, monitoring gebruik webclient)               | 30-11-2026           |
 
 \*\* Let op: als je rekenmodule versie 1.3.0 of hoger gebruikt, moet je het JSON-bestand met **validatieregels** als volgt aanpassen:
 
@@ -59,6 +59,7 @@ Zie ook de uitgebreide [release notes](https://github.com/HetWaterschapshuis/HyD
 
 |  **Versie**  |  **Status**   |
 |:-------------|:--------------|
+| **Versie 2.0.5 & 6** <br/> 30.11.2026 | Correct tonen van validatiegegevens in de kaart bij niet doorgevoerde inhoudelijke validatie door syntaxfouten |
 | **Versie 2.0.4** <br/> 23.11.2026 | Toevoegen van 'flag' bij gebruik van webclient voor requests naar de API t.b.v. monitoring gebruik webclient |
 | **Versie 2.0.3** <br/> 31.08.2026 | Aangepaste GeoJSON-generatie i.v.m. het verwerken van grote invoerbestanden |
 | **Versie 2.0.22** <br/> 15.06.2026 | Een volledige vernieuwing van de webclient, waarin verschillende wensen van gebruikers zijn verwerkt, zoals het kunnen bekijken van datasets voordat een validatie is gestart, het 'vasthouden' van het kaartzoombereik bij het wisselen tussen schermen, etc. |
