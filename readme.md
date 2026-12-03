@@ -1,7 +1,7 @@
 # HyDAMO Validatiehandboek
 
 Deze repository bevat de MkDocs-documentatie voor het HyDAMO Validatiehandboek op:
-https://hetwaterschapshuis.github.io/HyDAMOValidatiehandboek
+https://handboek.hydamo.nl/
 
 ## Installeer UV
 
