@@ -1,6 +1,6 @@
 site_name: HyDAMO Validatiehandboek
 site_description: Documentatie voor de HyDAMO Validatietool, validatieregels en ondersteunende bestanden.
-repo_url: https://github.com/HetWaterschapshuis/HyDAMOValidatiehandboek
+repo_url: https://handboek.hydamo.nl/
 repo_name: HetWaterschapshuis/HyDAMOValidatiehandboek
 
 theme:
